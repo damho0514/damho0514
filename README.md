@@ -36,7 +36,7 @@
 <a href="https://damo-ai.vercel.app"><img src="./assets/btn-site.svg" height="30" alt="사이트 보기" /></a>
 
 **천국과 지옥** &nbsp;<sub>React Native(Expo) · three.js · Cloudflare Workers</sub><br/>
-눈 내리는 천국에서 시작해 끝없는 노란 방을 뚫고 나가는 3D 블록 탐험 게임. 설치 없이 브라우저에서 바로 하거나, 안드로이드·아이폰에 받을 수 있어요.<br/>
+웹, 안드로이드, 아이폰에서 실행되는 3D 게임입니다. 4분 동안 장비를 모은 뒤 마지막 한 명이 남을 때까지 겨룹니다. 설치 없이 브라우저에서도 할 수 있습니다.<br/>
 <a href="https://damho0514.github.io/voxel-valley/"><img src="./assets/btn-play.svg" height="30" alt="웹에서 바로 플레이" /></a>&nbsp;<a href="https://github.com/damho0514/voxel-valley"><img src="./assets/btn-repo.svg" height="30" alt="저장소" /></a>
 
 **Mingle Town** &nbsp;<sub>Flutter · Flame · WebSocket</sub><br/>
