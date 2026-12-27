@@ -27,17 +27,17 @@
 
 ### <img src="./assets/icon-work.svg" width="20" height="20" />&nbsp; Work
 
+**체험 수업 예약 웹** &nbsp;<sub>JavaScript · Cloudflare Workers</sub><br/>
+날짜와 시간을 고르면 남은 자리를 보여 주고, 정원이 차면 예약을 막는 예약 화면. 작은 공방을 가정해 직접 만든 예시입니다.<br/>
+<a href="https://class-booking-demo.voxel-valley-server.workers.dev"><img src="./assets/btn-site.svg" height="30" alt="사이트 보기" /></a>
+
+**DAMO 안심 가로등** &nbsp;<sub>Next.js · TypeScript</sub><br/>
+카메라로 사람과 차를 인식해 필요한 곳만 가로등을 밝히는 관제 화면 시연판. 휴대폰으로 열어도 됩니다.<br/>
+<a href="https://damo-ai.vercel.app"><img src="./assets/btn-site.svg" height="30" alt="사이트 보기" /></a>&nbsp;<a href="https://github.com/damho0514/Solar_Power_AI"><img src="./assets/btn-repo.svg" height="30" alt="저장소" /></a>
+
 **천국과 지옥** &nbsp;<sub>React Native(Expo) · three.js · Cloudflare Workers</sub><br/>
 눈 내리는 천국에서 시작해 끝없는 노란 방을 뚫고 나가는 3D 블록 탐험 게임. 설치 없이 브라우저에서 바로 하거나, 안드로이드·아이폰에 받을 수 있어요.<br/>
 <a href="https://damho0514.github.io/voxel-valley/"><img src="./assets/btn-play.svg" height="30" alt="웹에서 바로 플레이" /></a>&nbsp;<a href="https://github.com/damho0514/voxel-valley"><img src="./assets/btn-repo.svg" height="30" alt="저장소" /></a>
-
-**moa** &nbsp;<sub>React Native(Expo) · Cloudflare Workers</sub><br/>
-7080 가요, 찬송가, 우리들의 발라드를 무료로 듣는 음악 앱. 웹 · 안드로이드 · 아이폰 · 맥 메뉴바 위젯.<br/>
-<a href="https://damho0514.github.io/moa-music-releases/"><img src="./assets/btn-site.svg" height="30" alt="앱 받기" /></a>&nbsp;<a href="https://github.com/damho0514/moa-music-releases"><img src="./assets/btn-repo.svg" height="30" alt="저장소" /></a>
-
-**DAMO 안심 가로등** &nbsp;<sub>Next.js · TypeScript</sub><br/>
-도로 영상을 보고 필요한 곳만 가로등을 밝히는 관제 화면 시연판. 휴대폰으로 열어도 됩니다.<br/>
-<a href="https://damo-ai.vercel.app"><img src="./assets/btn-site.svg" height="30" alt="사이트 보기" /></a>&nbsp;<a href="https://github.com/damho0514/Solar_Power_AI"><img src="./assets/btn-repo.svg" height="30" alt="저장소" /></a>
 
 **Mingle Town** &nbsp;<sub>Flutter · Flame · WebSocket</sub><br/>
 같은 시간에 접속한 사람들이 캐릭터로 만나 노는 광장. 모자 고르기, 술래잡기 같은 소소한 놀이를 넣었습니다.<br/>
