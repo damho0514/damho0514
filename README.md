@@ -33,7 +33,7 @@
 
 **DAMO 안심 가로등** &nbsp;<sub>Next.js · TypeScript</sub><br/>
 카메라로 사람과 차를 인식해 필요한 곳만 가로등을 밝히는 관제 화면 시연판. 휴대폰으로 열어도 됩니다.<br/>
-<a href="https://damo-ai.vercel.app"><img src="./assets/btn-site.svg" height="30" alt="사이트 보기" /></a>&nbsp;<a href="https://github.com/damho0514/Solar_Power_AI"><img src="./assets/btn-repo.svg" height="30" alt="저장소" /></a>
+<a href="https://damo-ai.vercel.app"><img src="./assets/btn-site.svg" height="30" alt="사이트 보기" /></a>
 
 **천국과 지옥** &nbsp;<sub>React Native(Expo) · three.js · Cloudflare Workers</sub><br/>
 눈 내리는 천국에서 시작해 끝없는 노란 방을 뚫고 나가는 3D 블록 탐험 게임. 설치 없이 브라우저에서 바로 하거나, 안드로이드·아이폰에 받을 수 있어요.<br/>
